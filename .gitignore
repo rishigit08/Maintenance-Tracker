@@ -31,7 +31,12 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# Claude Code local files (worktrees contain their own node_modules)
+.claude/worktrees/
+.claude/launch.json
 
 # typescript
 *.tsbuildinfo
